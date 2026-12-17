@@ -1,0 +1,63 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Bozeman Pass, Inc."
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:bozemanpass.com:no-paas/deploy-on-your-own-vm:skill",
+      "displayName": "Deploy on your own VM",
+      "type": "application/agent-skills+md",
+      "url": "https://raw.githubusercontent.com/bozemanpass/no-paas/main/plugins/toolchain/skills/deploy-on-your-own-vm/SKILL.md",
+      "description": "End-to-end journey for taking an application from a developer's machine to a rented VM the user controls, using Docker Compose or single-node Kubernetes: create the VM, configure it, deploy the app.",
+      "tags": ["deployment", "self-hosted", "vm", "docker-compose", "kubernetes"],
+      "representativeQueries": [
+        "put my app on a VM I control",
+        "make my web app public without a PaaS like Heroku or Vercel",
+        "self-host my application on a rented server",
+        "run my app on single-node Kubernetes on my own machine"
+      ]
+    },
+    {
+      "identifier": "urn:air:bozemanpass.com:no-paas/deploy-with-stack:skill",
+      "displayName": "Deploy with Stack",
+      "type": "application/agent-skills+md",
+      "url": "https://raw.githubusercontent.com/bozemanpass/stack/main/skills/deploy-with-stack/SKILL.md",
+      "description": "Package a project made of multiple containerized services as a stack, then deploy it to Docker Compose or Kubernetes using the stack CLI.",
+      "tags": ["deployment", "docker", "docker-compose", "kubernetes"],
+      "representativeQueries": [
+        "deploy a web app and its database with docker compose",
+        "package my multi-container project so it is easy to deploy",
+        "deploy the same app to Docker Compose and Kubernetes",
+        "let my colleagues use an app that only runs on my laptop"
+      ]
+    },
+    {
+      "identifier": "urn:air:bozemanpass.com:no-paas/manage-vms-with-machine:skill",
+      "displayName": "Manage VMs with Machine",
+      "type": "application/agent-skills+md",
+      "url": "https://raw.githubusercontent.com/stirlingbridge/machine/main/skills/manage-vms-with-machine/SKILL.md",
+      "description": "Create, list and destroy cloud VMs on DigitalOcean, Vultr or Google Cloud Platform with the machine CLI, including cloud-init setup and automatic DNS records.",
+      "tags": ["vm", "digitalocean", "vultr", "gcp", "cloud-init"],
+      "representativeQueries": [
+        "create a DigitalOcean droplet from the command line",
+        "spin up a cloud server with a DNS name",
+        "rent a VM on Vultr to host something",
+        "tear down a test VM and clean up its DNS record"
+      ]
+    },
+    {
+      "identifier": "urn:air:bozemanpass.com:no-paas/provision-machines:skill",
+      "displayName": "Provision machines",
+      "type": "application/agent-skills+md",
+      "url": "https://raw.githubusercontent.com/stirlingbridge/machine-provisioning/main/skills/provision-machines/SKILL.md",
+      "description": "Compose cloud-init provisioning scripts that turn a fresh VM into a Docker or podman host, or a single-node k3s Kubernetes cluster with automatic HTTPS.",
+      "tags": ["provisioning", "cloud-init", "docker", "k3s", "kubernetes"],
+      "representativeQueries": [
+        "set up single-node k3s on a new VM",
+        "cloud-init script to install Docker on a server",
+        "configure a fresh server to host my app with automatic HTTPS"
+      ]
+    }
+  ]
+}
